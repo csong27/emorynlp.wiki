@@ -13,3 +13,7 @@ I used a HashMap to store the dictionary, the class for the dictionary is [here]
 
 
 **Word Embedding**
+  
+I used [VectorLoader](https://github.com/csong27/emorynlp/blob/master/src/main/java/edu/emory/mathcs/nlp/emorynlp/component/util/VectorLoader.java) to store the word embedding vectors for each word. This class also contains clustering algorithms provided by [Smile](https://github.com/haifengl/smile). 
+  
+To concatenate the dense vectors, I added a global variable to store the dense features in [FeatureTemplate](https://github.com/csong27/emorynlp/blob/master/src/main/java/edu/emory/mathcs/nlp/emorynlp/component/feature/FeatureTemplate.java#L45). Also, I changed **getFeature** function [here](https://github.com/csong27/emorynlp/blob/master/src/main/java/edu/emory/mathcs/nlp/emorynlp/ner/features/NERFeatureTemplate.java#L75) to concatenate.
